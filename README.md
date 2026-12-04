@@ -7,7 +7,7 @@ Campos dos Goytacazes, RJ, Brasil · Aberto a trabalho remoto | Open to remote w
 
 ## Português
 
-Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando equipes de 7 a 9 pessoas. Mestrado, com pesquisa em métodos de decisão (10 artigos em periódicos). Hoje trabalho com Python, SQL, Power BI e estatística para transformar dados em decisões de preço, estoque e operação.
+Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando equipes de 7 a 9 pessoas. Mestrado, com pesquisa em métodos de decisão (10 artigos em periódicos). Hoje trabalho com Python, SQL, Power BI e estatística para transformar dados em decisões.
 
 **Comece por aqui** (projetos do [portfolio-ds](https://github.com/safsalles/portfolio-ds)):
 
