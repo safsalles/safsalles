@@ -17,7 +17,7 @@ Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando 
 
 ## English
 
-10+ years in retail, across controllership, supply and pricing, leading teams of 7 to 9 people. Master's degree, with research on decision methods (10 journal papers). I use Python, SQL, Power BI and statistics to turn data into pricing, inventory and operations decisions.
+10+ years in retail, across controllership, supply and pricing, leading teams of 7 to 9 people. Master's degree, with research on decision methods (10 journal papers). I use Python, SQL, Power BI and statistics to turn data into decisions.
 
 **Start here** (projects in [portfolio-ds](https://github.com/safsalles/portfolio-ds/blob/main/README.en.md)):
 
