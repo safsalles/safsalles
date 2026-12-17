@@ -1,7 +1,6 @@
-# Sérgio Salles
+<img src="assets/cabecalho.svg" width="100%" alt="Sérgio Salles, cientista e analista de dados">
 
-**Analista de dados** | **Data analyst**
-Campos dos Goytacazes, RJ, Brasil · Aberto a trabalho remoto | Open to remote work
+**Campos dos Goytacazes, RJ, Brasil** · Aberto a trabalho remoto | Open to remote work
 
 *[Português](#português) · [English](#english)*
 
@@ -11,9 +10,12 @@ Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando 
 
 **Comece por aqui** (projetos do [portfolio-ds](https://github.com/safsalles/portfolio-ds)):
 
-- [Quanto custa o fim da escala 6x1](https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha): quanto a folha sobe com a jornada de 40h, por setor, porte e estado.
-- [Quanto comprar: open to buy](https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy): previsão de demanda, elasticidade e orçamento de compra por mês.
-- [Escalação e contratações no futebol](https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes): formação de equipes com jogadores que se completam, a partir da minha dissertação.
+<p align="center">
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha"><img src="assets/6x1-pt.svg" width="270" alt="Fim da escala 6x1"></a>
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy"><img src="assets/otb-pt.svg" width="270" alt="Open to buy"></a>
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes"><img src="assets/futebol-pt.svg" width="270" alt="Escalação no futebol"></a>
+</p>
+
 
 ## English
 
@@ -21,9 +23,12 @@ Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando 
 
 **Start here** (projects in [portfolio-ds](https://github.com/safsalles/portfolio-ds/blob/main/README.en.md)):
 
-- [What ending Brazil's 6-day week costs](https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha): how much payroll rises with a 40h week, by sector, firm size and state.
-- [How Much to Buy: Open to Buy](https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy): demand forecast, price elasticity and the monthly buying budget.
-- [Football Lineup and Signings](https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes): building teams of players who complement each other, based on my master's dissertation.
+<p align="center">
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha"><img src="assets/6x1-en.svg" width="270" alt="Ending the 6-day week"></a>
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy"><img src="assets/otb-en.svg" width="270" alt="Open to buy"></a>
+  <a href="https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes"><img src="assets/futebol-en.svg" width="270" alt="Football lineup"></a>
+</p>
+
 
 ## Contato | Contact
 
