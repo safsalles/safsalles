@@ -11,9 +11,9 @@ Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando 
 
 **Comece por aqui** (projetos do [portfolio-ds](https://github.com/safsalles/portfolio-ds)):
 
-- [Preço e receita no e-commerce](https://github.com/safsalles/portfolio-ds/tree/main/varejo/pricing-olist): quais categorias perdem vendas se o preço subir.
-- [Ruptura e venda perdida no varejo](https://github.com/safsalles/portfolio-ds/tree/main/varejo/gestao-estoque-varejo): o que falta nas lojas, quanto custa e quem resolve.
-- [Quantos atendentes contratar](https://github.com/safsalles/portfolio-ds/tree/main/operacoes/dimensionamento-equipe): previsão de demanda e dimensionamento de equipe.
+- [Quanto custa o fim da escala 6x1](https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha): quanto a folha sobe com a jornada de 40h, por setor, porte e estado.
+- [Quanto comprar: open to buy](https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy): previsão de demanda, elasticidade e orçamento de compra por mês.
+- [Escalação e contratações no futebol](https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes): formação de equipes com jogadores que se completam, a partir da minha dissertação.
 
 ## English
 
@@ -21,9 +21,9 @@ Mais de 10 anos no varejo, em controladoria, abastecimento e pricing, liderando 
 
 **Start here** (projects in [portfolio-ds](https://github.com/safsalles/portfolio-ds/blob/main/README.en.md)):
 
-- [E-commerce Pricing and Revenue](https://github.com/safsalles/portfolio-ds/tree/main/varejo/pricing-olist): which categories lose sales if the price goes up.
-- [Retail Stockouts and Lost Sales](https://github.com/safsalles/portfolio-ds/tree/main/varejo/gestao-estoque-varejo): what is missing in the stores, what it costs and who fixes it.
-- [Call Center Staffing](https://github.com/safsalles/portfolio-ds/tree/main/operacoes/dimensionamento-equipe): demand forecast and staffing.
+- [What ending Brazil's 6-day week costs](https://github.com/safsalles/portfolio-ds/tree/main/setor-publico/escala-5x2-folha): how much payroll rises with a 40h week, by sector, firm size and state.
+- [How Much to Buy: Open to Buy](https://github.com/safsalles/portfolio-ds/tree/main/varejo/open-to-buy): demand forecast, price elasticity and the monthly buying budget.
+- [Football Lineup and Signings](https://github.com/safsalles/portfolio-ds/tree/main/futebol-analytics/escalacao-e-contratacoes): building teams of players who complement each other, based on my master's dissertation.
 
 ## Contato | Contact
 
