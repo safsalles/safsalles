@@ -1,4 +1,4 @@
-"""Gera as imagens SVG do perfil (direção A: preto, faixa diagonal no cabeçalho e a mesma faixa, bem leve, nos cartões)."""
+"""Gera o cabeçalho do perfil em SVG. Os cartões vêm de assets/gerar_cartoes.py, no portfolio-ds."""
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -34,24 +34,21 @@ def cabecalho():
     svg("cabecalho.svg", 880, 240, "Sérgio Salles, cientista e analista de dados", corpo)
 
 
-def cartao(nome, numero, linha1, linha2, titulo):
-    corpo = (f'<polygon points="236,0 270,0 150,180 116,180" fill="{BRANCO}" fill-opacity="0.06"/>'
-             + texto(20, 42, titulo, 17, BRANCO, SERIFA)
-             + texto(20, 100, numero, 34, BRANCO, SERIFA)
-             + f'<rect x="20" y="114" width="32" height="3" fill="{VERMELHO}"/>'
-             + texto(20, 142, linha1, 13, CINZA) + texto(20, 161, linha2, 13, CINZA))
-    svg(nome, 286, 180, f"{titulo}: {numero} {linha1} {linha2}", corpo, margem=8)
+def cabecalho_celular():
+    faixa = (f'<g class="faixa"><polygon points="452,0 496,0 316,270 272,270" fill="{BRANCO}"/>'
+             f'<polygon points="508,0 519,0 339,270 328,270" fill="{VERMELHO}"/></g>')
+    corpo = (faixa + texto(28, 78, "Sérgio Salles", 48, BRANCO, SERIFA)
+             + f'<rect x="30" y="98" width="56" height="4" fill="{VERMELHO}"/>'
+             + texto(28, 142, "Cientista e analista de dados", 21, CINZA)
+             + texto(28, 172, "Data scientist and analyst", 21, CINZA)
+             + texto(28, 212, "Python · SQL", 19, CINZA) + texto(28, 240, "Power BI · Tableau", 19, CINZA))
+    svg("cabecalho-cel.svg", 480, 270, "Sérgio Salles, cientista e analista de dados", corpo)
 
 
 def main():
     SAIDA.mkdir(exist_ok=True)
     cabecalho()
-    cartao("6x1-pt.svg", "R$ 13,3 bi", "a mais por mês na folha", "com a jornada de 40h", "Fim da escala 6x1")
-    cartao("6x1-en.svg", "R$ 13.3 bn", "more payroll per month", "with a 40-hour week", "End of the 6-day week")
-    cartao("otb-pt.svg", "US$ 4,92 mi", "ainda por comprar", "nos próximos 3 meses", "Open to buy")
-    cartao("otb-en.svg", "US$ 4.92 m", "still to be bought", "over the next 3 months", "Open to buy")
-    cartao("futebol-pt.svg", "10", "jogadores que se completam,", "não os 10 mais fortes", "Escalação")
-    cartao("futebol-en.svg", "10", "players who complement", "each other, not the top 10", "Football lineup")
+    cabecalho_celular()
 
 
 if __name__ == "__main__":
